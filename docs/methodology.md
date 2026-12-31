@@ -30,5 +30,5 @@ These values describe the current notebook run and should not be presented as th
 
 ## Output files
 - `results/figures/`: plots extracted from the executed notebook.
-- `results/predictions.csv`: header template only. Run the notebook's final export cell to generate the actual prediction rows.
-- `results/evaluation_metrics.csv`: evaluation metrics from the recorded notebook output.
+- `results/pm25_test_predictions.csv`: header template only. Run the notebook's final export cell to generate the actual prediction rows.
+- `results/pm25_reconstruction_metrics.csv`: evaluation metrics from the recorded notebook output.
